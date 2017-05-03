@@ -1,0 +1,1 @@
+Todas as telas tem um design programado que de início teve seu layout feito em PSD puro, e todos os detalhes do site estão 90% parecidos com o layout definido. Um layout simples e bonito com cores chamativas e calmas ao mesmo tempo, deixando o site mais moderno possível.
