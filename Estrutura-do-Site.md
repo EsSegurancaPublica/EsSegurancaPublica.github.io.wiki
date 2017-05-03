@@ -1,0 +1,1 @@
+As Tags html utilizadas são as mais simples, mas que no trabalho todo a mais utilizada foi a div, para fazer a barra fixa foi usada bastante as listas, tags de imagens e de texto como parágrafo e títulos
